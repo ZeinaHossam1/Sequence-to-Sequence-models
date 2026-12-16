@@ -1,0 +1,7 @@
+.venv/
+resources/
+checkpoints/
+checkpoints_experiments/
+checkpoints_part2/
+.ipynb_checkpoints/
+.DS_Store
